@@ -36,6 +36,7 @@ Start the server script and check for errors.
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
+```
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 content = """
@@ -94,7 +95,7 @@ server_address = ('', 8000)
 httpd = HTTPServer(server_address, MyHandler)
 print("My webserver is running...")
 httpd.serve_forever()
-
+```
 
 ## OUTPUT:
 <img width="326" height="313" alt="Screenshot 2026-12-17 212352" src="https://github.com/user-attachments/assets/3ff582b2-06dc-4be0-aa7c-656b3b371b9e" />
